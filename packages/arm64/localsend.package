@@ -1,6 +1,6 @@
 Package: localsend
 Architecture: arm64
-Version: 1.19.0+65
+Version: 1.19.1+66
 Priority: optional
 Essential: no
 Section: x11
@@ -8,12 +8,12 @@ Maintainer: Tienisto <dev.tien.donam@gmail.com>
 Installed-Size: 30600
 Pre-Depends: libc6 (>= 2.34)
 Depends: libayatana-appindicator3-1, libayatana-ido3-0.4-0, libegl1, libgles2, xdg-user-dirs
-Filename: https://github.com/localsend/localsend/releases/download/v1.19.0/LocalSend-1.19.0-linux-arm-64.deb
-Size: 24608686
-MD5sum: 798faf8c0b0043da3df0880e3bda87e7
-SHA1: fa52e9112ae142c1203162e117dae4d21c573240
-SHA256: 8a54f1dc0f70ef4d9fa3037a29e8713d5580c461675fae9a5ba59b39010513c3
-SHA512: c9fe92cfd5bf8a2b0889af6f1fe21654eda978932db661f4cab1521350860ed6ade37f38947719d47b0cde0cc9bd6f9e846737c79a7d3c4c1ac61ecc9bed4b77
+Filename: https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-linux-arm-64.deb
+Size: 24645086
+MD5sum: df9b5afb42f41cb60dd1a1b143694445
+SHA1: 04cad54300de7048f9c7a41cacf82a1468cf0362
+SHA256: de0d03fa5d00d2769009cb9f5457e25bb5268b4ba721cb55327ba965184d6095
+SHA512: 378015b69f8ba28dd1eedada4a96a5b524a8f66e5a03afec876142624881ddc0d3b4f10ac4f3f1948529001771cb545d3ef2f3c1ac6bd1f35e585f6c7ac89bba
 Homepage: https://localsend.org/
 Description: An open source cross-platform alternative to AirDrop
 Uploaders: TheGB0077 <gb.lima.dev@gmail.com>

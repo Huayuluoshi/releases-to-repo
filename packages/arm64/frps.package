@@ -1,16 +1,16 @@
 Package: frps
 Architecture: arm64
-Version: 0.72.0+1
+Version: 0.72.1+1
 Priority: optional
 Section: web
 Maintainer: wcbing <i@wcbing.top>
 Installed-Size: 18672
-Filename: https://github.com/wcbing-deb-packager/frp-debs/releases/download/v0.72.0/frps_0.72.0+1_arm64.deb
-Size: 5023196
-MD5sum: 99f24f7dfbf5c71bceb4db8221bdd2c7
-SHA1: b4c85d07b059edde0a76033562cf2c4cc8c16802
-SHA256: a0495d5fe515b5054eb353d7aa13a29a0ac84a9d02473549f4447abe2b8f6efd
-SHA512: aecce28159e9a2dfd454cc42fce31e44b94ef63d163bf29ffdf4137813fa74363e1f73a932a41b3f4863afef18cd38299036ff7a693f00c0d438e3258c9fc27c
+Filename: https://github.com/wcbing-deb-packager/frp-debs/releases/download/v0.72.1/frps_0.72.1+1_arm64.deb
+Size: 5023060
+MD5sum: 8e351f699e91ae5400d4e99666e33f7f
+SHA1: 2a28ce23d58227bddcbcc9b637e58ba568a05cbe
+SHA256: 4188aa5c4ccff54474c0c3f21f00f30b6598ccf38f323f4d3f5b61fe0c94a6a1
+SHA512: cf7cabce7c3817ce66bcd723333192693b1833babb0c6c5be28c4c7c3e91da3d72891d5aaaeb3301e3ece3ce90f3b595a285956b973490f89572c30c53fe8423
 Homepage: https://gofrp.org/
 Description: A fast reverse proxy to help you expose a local server
  behind a NAT or firewall to the internet.

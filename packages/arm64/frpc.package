@@ -1,16 +1,16 @@
 Package: frpc
 Architecture: arm64
-Version: 0.72.0+1
+Version: 0.72.1+1
 Priority: optional
 Section: web
 Maintainer: wcbing <i@wcbing.top>
 Installed-Size: 15200
-Filename: https://github.com/wcbing-deb-packager/frp-debs/releases/download/v0.72.0/frpc_0.72.0+1_arm64.deb
-Size: 4231596
-MD5sum: aa2b39d4c09048cc769e5ab846bb5cca
-SHA1: 15f8f34106a6a4bc6345b7bc83ab31d7a0069520
-SHA256: d74c53bc6b13d182fbf734edd2e2c3d24d9f160753f7b7a991a3466d7c33d0e9
-SHA512: 1dafec596159481d48b49eda60539ea776c6d69f95d017348577c9b5f0304c0ba8ec13359c9cb390a408b2e622cbbb73b3193a8fe73f75c154a8e180ac3bdbd9
+Filename: https://github.com/wcbing-deb-packager/frp-debs/releases/download/v0.72.1/frpc_0.72.1+1_arm64.deb
+Size: 4231736
+MD5sum: 440d12cd30613c143fc039d13386cd83
+SHA1: cc188a8e5fef10717728951f36c7a56e4fc18120
+SHA256: 6384089f90575200a4cf42de8f735a6bd5ef4cd577b89d9c706803f446b0c860
+SHA512: fa009325a4ef95cadd99e71c4f8a6cd5a46907e81648b8e412272152e98de4ce909626b3f211121c55cf4f803baaf8411009e842da93d63effeef80e51761721
 Homepage: https://gofrp.org/
 Description: A fast reverse proxy to help you expose a local server
  behind a NAT or firewall to the internet.

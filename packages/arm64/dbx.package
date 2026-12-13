@@ -1,16 +1,16 @@
 Package: dbx
 Architecture: arm64
-Version: 0.6.79-beta.20261209.1
+Version: 0.6.80-beta.20261212.1
 Priority: optional
 Maintainer: skyler
-Installed-Size: 97748
+Installed-Size: 98403
 Depends: libappindicator3-1, libwebkit2gtk-4.1-0, libgtk-3-0
-Filename: https://github.com/t8y2/dbx/releases/download/v0.6.79/DBX_0.6.79_arm64.deb
-Size: 53479564
-MD5sum: acee6352d1d217eb47f52d4dd6915f4c
-SHA1: d30540beb4f37c5971af4a9d544dad12a03cb0e4
-SHA256: 94d5ecac0638e61c8d05ae28f6291dd312338b533b9ddcee3a2286baf66d2d95
-SHA512: 8c859f0d6e18e75374f3d50e8cbb1c039766ad2f4cb7f2034449903a1853595bb1e06f9c21b2fb5cc62e92a8ceaa37ca5db397fd35c19306476d4bf700e18111
+Filename: https://github.com/t8y2/dbx/releases/download/v0.6.80/DBX_0.6.80_arm64.deb
+Size: 53805952
+MD5sum: cebccbec08dde327444bad727b2e41e8
+SHA1: 9d28dc91ca9d38825ac431f9975d08f1dbf370bb
+SHA256: df6106ab3580803a674b87fd714ae0067b319bb555f1300eece97b97a508a08f
+SHA512: 314c0de5f6a70896d5b785c6577c3c06fd74c11970ef7a63856f2701ac753145b84ec34db34f7ddb9e409c5f58986937e48122cce4747595add09804f8406c77
 Description: Open-source database management tool
  (none)
 

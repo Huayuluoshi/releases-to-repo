@@ -1,17 +1,17 @@
 Package: lazygit
 Architecture: arm64
-Version: 0.67.0+1
+Version: 0.68.0+1
 Priority: optional
 Section: utils
 Maintainer: wcbing <i@wcbing.top>
-Installed-Size: 19424
+Installed-Size: 20000
 Depends: git
-Filename: https://github.com/wcbing-deb-packager/lazygit-debs/releases/download/v0.67.0/lazygit_0.67.0+1_arm64.deb
-Size: 4720608
-MD5sum: baa57f262b6c43bc82f773be715f0304
-SHA1: 262d1785f2be40087316cbdd4f109fd2a3395960
-SHA256: 83be0ad830eff924e9bf1a63bf5373e9f5b308d85ab92a87df9afc6e5d0c6231
-SHA512: 870bc28731a2ac42de2f19f9d2fbc58c9f610e53dfd1e87e6b34699bad109f64c7975a82dbcf8b1773192a14fec8ef065e41158fff980b7c566e70be8465809d
+Filename: https://github.com/wcbing-deb-packager/lazygit-debs/releases/download/v0.68.0/lazygit_0.68.0+1_arm64.deb
+Size: 4963652
+MD5sum: 0ffe576f45225860c740a4351b1f63b5
+SHA1: 6a8add1cc4fd90c6ffc6e50de0ee667118bca316
+SHA256: 8663fc4e8d51bba611fa7f11076298750059a790cf1a9dbd5623dd328f2af7ab
+SHA512: 6ccc16dd0a4e2260bd810c4725053c1e82a0f888500ba58b70f6031f83adf39fae69749f74c3641a69bb6f0eea4c12b0ca58ca73549ed925b4948bf465f67d53
 Homepage: https://github.com/jesseduffield/lazygit
 Description: A simple terminal UI for git commands
 
