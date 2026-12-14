@@ -1,10 +1,10 @@
 Package: fooyin
 Architecture: amd64
-Version: 0.16.1-1~debian.13~trixie
+Version: 0.16.2-1~debian.13~trixie
 Priority: optional
 Section: sound
 Maintainer: Luke Taylor <luket@pm.me>
-Installed-Size: 47876
+Installed-Size: 47971
 Depends: libc6,
     libstdc++6,
     libqt6sql6-sqlite (>= 6.4.0),
@@ -27,12 +27,12 @@ Depends: libc6,
     libvorbisfile3,
     libsoundtouch1,
     libsoxr0, libicu76, libtag2, libflac14, libmpg123-0t64, libqt6core6t64 (>= 6.4.0), libqt6gui6 (>= 6.4.0), libqt6widgets6 (>= 6.4.0), libqt6network6 (>= 6.4.0), libqt6concurrent6 (>= 6.4.0), libqt6sql6 (>= 6.4.0), libqcoro6core0t64, libqcoro6network0t64
-Filename: https://github.com/fooyin/fooyin/releases/download/v0.16.1/fooyin_0.16.1-trixie_amd64.deb
-Size: 16568406
-MD5sum: 347b05f4237865e8e34ff65c1b8e75fa
-SHA1: 193e6564764375dc21e496109d20fa150a010c98
-SHA256: d50ecd234bb61e6643e004878d50fd6d3094824fdfe6f4a58e5bbaf4a65cbed4
-SHA512: a97977213714a32ab210a0a68c7b189c55a8ae1c789b925bff889b8c933d20d4db5f0bc24c0f06c85cb9f20762e9ab01ae87bc71bf2b322f3df1fd03c44c9afb
+Filename: https://github.com/fooyin/fooyin/releases/download/v0.16.2/fooyin_0.16.2-trixie_amd64.deb
+Size: 16601226
+MD5sum: 3e2cf668d6086ebb6bff6850c5daedf1
+SHA1: de4d0cdbc7c66dbeec0cf301d46f45c4f0acee89
+SHA256: 1bcb7c274e4cd04b70e615f1a1c78f6f481022b91cc1b8262ff8a689b5f0d379
+SHA512: ba63e547e5bc03d13d1baa89730e029fc1d35bad9ab748c31578d7509c07608cb0e17231597025b3becc649e8aba73fe3ca1eeaf25d89bba37218864bcc49764
 Homepage: https://www.fooyin.org
 Description: A customisable music player
 
