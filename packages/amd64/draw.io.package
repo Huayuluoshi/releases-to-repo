@@ -1,18 +1,18 @@
 Package: draw.io
 Architecture: amd64
-Version: 32.8.0
+Version: 32.8.8
 Priority: optional
 Section: default
 Maintainer: draw.io <desktop@draw.io>
-Installed-Size: 373236
+Installed-Size: 364409
 Depends: libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0
 Recommends: libappindicator3-1
-Filename: https://github.com/jgraph/drawio-desktop/releases/download/v32.8.0/drawio-amd64-32.8.0.deb
-Size: 126560956
-MD5sum: f8711f2bfebac8a030f16fc0941b1a0d
-SHA1: 7075c2ac6d2c684d09ee2778c20149408daf54a2
-SHA256: 4c1b6a9a6c9faf6659c856aec830685e7ee0c95ebe2ed22896babe49c1ca468e
-SHA512: c06012154647bfab18dd4243399ce573e230076abb182ffb86bd3e181ce3ba8862285c5db83ecafb1648384d2189da9516c851c84c050a1e89a6783e416349ff
+Filename: https://github.com/jgraph/drawio-desktop/releases/download/v32.8.8/drawio-amd64-32.8.8.deb
+Size: 128629812
+MD5sum: 9d582f233ad9fd21e583803331358423
+SHA1: d32e967a28f6c20b0f1e029b855d166ffe22a562
+SHA256: 7860ada2c05ae432295a837f361876e16a54c674ecef9d089aa55825b3093ab5
+SHA512: f195fa6d5c6ca494f9b3b0cc459bec3f844eb8dcdfa1999be1844639f36f59ded20c89c53e5e66e483f21eb174f3a7b507373deb4807b35ad51594512d95a81e
 Homepage: https://github.com/jgraph/drawio
 Description: 
   draw.io desktop

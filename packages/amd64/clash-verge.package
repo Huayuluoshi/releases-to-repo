@@ -1,19 +1,19 @@
 Package: clash-verge
 Architecture: amd64
-Version: 2.5.10
+Version: 2.6.0
 Priority: optional
 Maintainer: zzzgydi, Tunglies, wonfen, MystiPanda
-Installed-Size: 292989
+Installed-Size: 300127
 Provides: clash-verge
 Depends: openssl, libayatana-appindicator3-1, libwebkit2gtk-4.1-0, libgtk-3-0
 Conflicts: clash-verge
 Replaces: clash-verge
-Filename: https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.5.10/Clash.Verge_2.5.10_amd64.deb
-Size: 103408266
-MD5sum: 2a6cb5d225229eae5fa40c537e3c5d8c
-SHA1: 58ae6a7dbf3ef02d97619c602edcfd8b3165b7d3
-SHA256: add8564811ba4d2305da443288d23a26c5ed19674b676a0bb58b99ec4f7d13cf
-SHA512: e4430e70b95c039a129414cdc4d52f752968994330ec457d3ff77d75257a26544fb4693b95bb0d5776a6d43b8ffbf74293edc837ef895c76c347ba221c48e7d1
+Filename: https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.6.0/Clash.Verge_2.6.0_amd64.deb
+Size: 105622680
+MD5sum: 951c1763cee60f0bb773c9fc895da685
+SHA1: b8160b43799a3994ce6d76c56b0871009079ddb3
+SHA256: 0b2f77abbb1fd0c4bbf9069b5caa537e43fc78511175da7fbfc6de6de3d46e6d
+SHA512: 2845c96f4a4f50d656a372509c743a861251e34c112b53c231cc87617e15ce2376e9bd4908cce4280d5fe1a2df306792f3ae4422fada11961ce7ef634adf880a
 Description: Clash Verge Rev
  Clash Verge Rev
 
