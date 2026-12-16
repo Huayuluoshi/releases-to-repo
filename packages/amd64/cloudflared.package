@@ -1,16 +1,16 @@
 Package: cloudflared
 Architecture: amd64
-Version: 2026.12.0
+Version: 2026.12.1
 Priority: optional
 Section: default
 Maintainer: Cloudflare <support@cloudflare.com>
-Installed-Size: 39473
-Filename: https://github.com/cloudflare/cloudflared/releases/download/2026.12.0/cloudflared-linux-amd64.deb
-Size: 19994584
-MD5sum: a47df4dacb443f9277b130e47785459a
-SHA1: d851318ea91004dae5c47748a24df4e6a5dc3275
-SHA256: 463f9762f77350d19cccfa2e8a518f7d69465af9532ef68427c6d1f740c5417d
-SHA512: 94de793bb00a64771f0ea585a759666744bb55bf2ee80a0dd03c18cefc51446ecab66d16445179b0dc4533c8da1a2441f1381fc6ef386d5d748b7b48d90cf09a
+Installed-Size: 39742
+Filename: https://github.com/cloudflare/cloudflared/releases/download/2026.12.1/cloudflared-linux-amd64.deb
+Size: 20128060
+MD5sum: cc6622758c2fed54ff7edd986797cddd
+SHA1: 1e6a868ee263c2624ac7979563fa1bbc69f09cdc
+SHA256: cccb00ab64ad6363f43acad755f37a167dd4942e7fe51de6e9d35f2d1afa1be0
+SHA512: 28ab2ddca8d536caec8b8afdfabb99e125cbec83737def668dd4e356da7ad214a9439b969ef77d0ec681e001e591d73759bffb2bc2994b2057af7e06e48d79a2
 Homepage: https://github.com/cloudflare/cloudflared
 Description: Cloudflare Tunnel daemon
 License: Apache License Version 2.0

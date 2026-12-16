@@ -1,17 +1,17 @@
 Package: easypostman
 Architecture: amd64
-Version: 6.3.10-1
+Version: 6.3.11-1
 Priority: optional
 Section: Development
 Maintainer: Laker <Unknown>
-Installed-Size: 130961
+Installed-Size: 130998
 Provides: easypostman
 Depends: libasound2, libbrotli1, libbsd0, libc6, libfreetype6, libmd0, libpng16-16, libx11-6, libxau6, libxcb1, libxdmcp6, libxext6, libxi6, libxrender1, libxtst6, xdg-utils, zlib1g
-Filename: https://github.com/lakernote/easy-postman/releases/download/v6.3.10/Easypostman-6.3.10-linux-amd64.deb
-Size: 95173238
-MD5sum: 9ce5d47f433b428dfd8d62854a6a7fef
-SHA1: db16d5745d7c52dbfe83544ef2c1b01b17b54c8d
-SHA256: 1478ae094cbb64f1787764e1819b0e431fd46a0b95aab4e4418ea3b4da505def
-SHA512: e01e969e97dd5cb9ee95b9498819163cef54b551134ea5b5d1f893bc124651c29b428bf0714ed4dbe4f7510ecdd1b4e8644a3e5f874aec61b4bca6934cf417ca
+Filename: https://github.com/lakernote/easy-postman/releases/download/v6.3.11/Easypostman-6.3.11-linux-amd64.deb
+Size: 95227898
+MD5sum: defa62762d698bf8250fdd1e57522c16
+SHA1: 498019aa9af6fa059b2389070286539ae82c95c8
+SHA256: c7ac52998c988026af2c0f65ad75efd92787da4606d31d993410ec043a1ebd90
+SHA512: 2994904fdf9b7ced550753fa58f8c0212df93832cec0281e633bb6ce2cd102aab41d544cc9ea9e917402b3353ac0f8cda62b08d1063f88fe75cd9307a40fbadd
 Description: A modern API testing tool similar to Postman
 
