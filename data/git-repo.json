@@ -289,6 +289,13 @@
             "arm64": "irori-sign-in_{version}-1_arm64.deb"
         }
     },
+    "irori-session": {
+        "repo": "irori-app/irori",
+        "file_list": {
+            "amd64": "irori-session_{version}-1_amd64.deb",
+            "arm64": "irori-session_{version}-1_arm64.deb"
+        }
+    },
     "joplin": {
         "repo": "laurent22/joplin",
         "file_list": {
