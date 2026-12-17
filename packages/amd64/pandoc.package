@@ -1,20 +1,20 @@
 Package: pandoc
 Architecture: amd64
-Version: 3.14-1
+Version: 3.15-1
 Priority: optional
 Section: text
 Maintainer: John MacFarlane <jgm@berkeley.edu>
-Installed-Size: 165980
+Installed-Size: 172104
 Depends: libc6 (>= 2.13), libgmp10, zlib1g (>= 1:1.1.4)
 Suggests: texlive-latex-recommended, texlive-xetex,
  texlive-fonts-recommended
 Replaces: pandoc-data
-Filename: https://github.com/jgm/pandoc/releases/download/3.14/pandoc-3.14-1-amd64.deb
-Size: 36039194
-MD5sum: bd0d8ab31d4417f6a4c4579156d93107
-SHA1: adb9365b68be3afabb075d4a6c89553dbc835844
-SHA256: dedb81f20345b76d7168ba551d90abceb707977fece789a79874094fe3833915
-SHA512: fba069573134a6799bdf673ebce67abf4ca73d1baad9352324f05db7ca8c58f98cd0e1a35842026b12f137f26cac5a384ab854d6dc532f7eccf139a902038761
+Filename: https://github.com/jgm/pandoc/releases/download/3.15/pandoc-3.15-1-amd64.deb
+Size: 38239302
+MD5sum: 9ec4bc1d8579d5c4cd64ea35bdbb4303
+SHA1: ea381c1d9895625589bf3a01dfb6310bbb72b97d
+SHA256: 8cb01c687bb34322bbd52e8f159ef91132cba729030f047ffcb4a9cc8b2f35e4
+SHA512: cf3173813562d1195696555e066d6f1f742b14017291e8db736ff8ef752666e6289b778987e6a55ce1b76305d19bb760ae09cd6c11e29b8656b17aa82c2f5f3f
 Description: general markup converter
   Pandoc is a Haskell library for converting from one markup format
   to another, and a command-line tool that uses this library. The

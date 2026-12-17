@@ -1,16 +1,16 @@
 Package: rayburst
 Architecture: amd64
-Version: 4.1.3
+Version: 4.1.4
 Priority: optional
 Maintainer: AnInsomniacy
-Installed-Size: 77275
+Installed-Size: 77697
 Depends: libayatana-appindicator3-1, libwebkit2gtk-4.1-0, libgtk-3-0
-Filename: https://github.com/AnInsomniacy/rayburst/releases/download/v4.1.3/Rayburst_4.1.3_amd64.deb
-Size: 28788618
-MD5sum: d9f07d8a5b03dace8d9f9d8a586b0203
-SHA1: 296eb8cab17c303dfb2af7605e6773cd672f6643
-SHA256: d3d3fe4415ece90268f8e7174151c3a9592960f764a3b811f522a1941dbacf7e
-SHA512: 030892b4cacb5e08a233f22b4eafc9eb41ad698df14d77633cec7d65f41da3af197a5a97a62c8f89d40e76694c65a673941429d4278df67db4b8931c2e521d76
+Filename: https://github.com/AnInsomniacy/rayburst/releases/download/v4.1.4/Rayburst_4.1.4_amd64.deb
+Size: 28974938
+MD5sum: 7bb09e8a16a0c1a714546c41bbf85e4f
+SHA1: 3dd145e512d207e5d72fe5ec6f8615c5b3adb5a9
+SHA256: b483a572d2115bb1fb1c98d0e78295396ae278d2374983400afeb6a6e5012b57
+SHA512: 6690eedd9905dbe9d918dd9069be9170aa98d2ceedd7fb055f89da5d4d16309a26c8e5a1eadae797df33c35540eb4b27ea778e5b739d6b0b87e4b7ef2d7dec5b
 Description: Redefining the open-source download manager
  (none)
 

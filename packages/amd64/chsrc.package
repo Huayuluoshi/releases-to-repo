@@ -1,17 +1,17 @@
 Package: chsrc
 Architecture: amd64
-Version: 0.2.7-1
+Version: 0.2.8-1
 Priority: optional
 Section: utils
 Maintainer: sanchuanhehe <wyihe5520@gmail.com>
-Installed-Size: 253
-Depends: libc6 (>= 2.34)
-Filename: https://github.com/RubyMetric/chsrc/releases/download/v0.2.7/chsrc_0.2.7-1_amd64.deb
-Size: 84290
-MD5sum: eb1e02bbedbeffcea42c3aad85e5f996
-SHA1: 9c47f9e55ae160d1acf9ca5df699ec7ee7c5a6aa
-SHA256: 955e9f27d850e6751e59c316f8a79de7668c083cc99eca4e7c1dbcf2eaec3579
-SHA512: dd129c0d64a2d1c1ac2cdf659e4698640a1857f3f9ee78b622030252a9f993d1d0c28c3539522bb77e6176d829a14d9e6e30ed4fcf94767634ff683eb9f32816
+Installed-Size: 274
+Depends: libc6 (>= 2.38)
+Filename: https://github.com/RubyMetric/chsrc/releases/download/v0.2.8/chsrc_0.2.8-1_amd64.deb
+Size: 92360
+MD5sum: 7dfa35f12a8d93c0fc0da7b18318ac76
+SHA1: 324c1d6314b0c7ca045193110e5e9361ad07746c
+SHA256: 6ccac7231277694cbf6f121019e3057f069299aea0732598bd5c99aeca3e6af3
+SHA512: 53b790f22c5941ba583cf4552b4b7cf1f28105b772ba83c50ca9c2693cd68060ad3eb2f79efb46f8d5c4ed6fac7f37b3a6d36c89f8907ec997828ca10eb7e22a
 Homepage: https://chsrc.run/
 Description: Change Source - A tool for changing software sources
  chsrc is a command-line tool for changing software sources (mirrors)
