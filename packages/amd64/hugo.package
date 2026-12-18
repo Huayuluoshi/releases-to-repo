@@ -1,15 +1,15 @@
 Package: hugo
 Architecture: amd64
-Version: 0.172.3
+Version: 0.172.4
 Priority: optional
 Maintainer: Bjørn Erik Pedersen <bjorn.erik.pedersen@gmail.com>
 Installed-Size: 61668
-Filename: https://github.com/gohugoio/hugo/releases/download/v0.172.3/hugo_extended_0.172.3_linux-amd64.deb
-Size: 22675486
-MD5sum: d6714dae3d51ebabfe0cc5210b666247
-SHA1: b3ea91e208bc9b79d3ae237152579286b1f923df
-SHA256: e11b3a4433f2812d7fbdb6f7ea87ab2cec47f76a06493b480a32f7201775c131
-SHA512: b5eaa9a2510baf01fb1a080f5b8940fffea5337c91d972a5634c571b94b182fabe12de7cc18cc179f7487fbd81eccd3307f7bae999c04aad486326d5e2813e00
+Filename: https://github.com/gohugoio/hugo/releases/download/v0.172.4/hugo_extended_0.172.4_linux-amd64.deb
+Size: 22691866
+MD5sum: 888029dbbbd9ae98fa7c9b325ec541c5
+SHA1: ba7fa1ac2a3bb2ce68b836b19bbde66b1d07cda8
+SHA256: 2a3a7b59981575b740f3356a4a3e1977a93d17bdd992420da37b4334b745a00c
+SHA512: f5877c180441e89a5cefb0be4eb7e2ad33392fc1b0abef6057a12320e95afc14ae18c6a32ab869557c1f6190218644c5af74b46234d672b5c14404f055f511b7
 Homepage: https://github.com/gohugoio/hugo
 Description: A fast and flexible Static Site Generator written in Go.
 

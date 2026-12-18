@@ -1,17 +1,18 @@
 Package: fresh-editor
 Architecture: amd64
-Version: 0.5.11-1
+Version: 0.5.13-1
 Priority: optional
 Section: editors
 Maintainer: Noam Lewis <jones.noamle@gmail.com>
-Installed-Size: 47537
+Installed-Size: 53466
 Depends: libc6 (>= 2.30), libgcc-s1 (>= 4.2)
-Filename: https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh-editor_0.5.11-1_amd64.deb
-Size: 14499720
-MD5sum: a681c4bcd9977f3c61dc3bf8a18cfb87
-SHA1: b864aa18fa566c0c4945a6d64bb04ce953e7dc49
-SHA256: 4af6810342e7953c915801fd0a08ca33076da3a2c8779a799ef20b81ced1f181
-SHA512: 70f9db30211442ca64c97b165e7c3a4021378578a81f591ec1f3e31dfdd27f09c400f0961dd187d4647fab4aba94db711ba1842ee122c7f3bc8d7248b02b96fc
+Suggests: fresh-gui
+Filename: https://github.com/sinelaw/fresh/releases/download/v0.5.13/fresh-editor_0.5.13-1_amd64.deb
+Size: 16652692
+MD5sum: 6fc5eac95d339ae19e37ba6737668236
+SHA1: 41dbded6af60e6b9fa84ba36d686874586518684
+SHA256: 836b6b1d57f034d87953586a7abddb663ccaa3e08acf10da6c4695fb5776391f
+SHA512: e239ec9431b16354a2656b8295b1c83155baac0404b9f73aa6abf39b3aaf01617e11d56ebc9e2897efd18157be6f5bb96579345b9f3e95b9f382ea54afd92c7b
 Homepage: https://sinelaw.github.io/fresh/
 Description: lightweight fast terminal-based text editor with LSP and TypeScript plugins
  Fresh is a lightweight, fast terminal-based text editor with LSP support
