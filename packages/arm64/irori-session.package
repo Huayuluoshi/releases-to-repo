@@ -1,0 +1,19 @@
+Package: irori-session
+Architecture: arm64
+Version: 1.6.7-1
+Priority: optional
+Section: games
+Maintainer: Diaconu Radu-Mihai <52667211+countradooku@users.noreply.github.com>
+Installed-Size: 407
+Depends: irori, kwin-wayland | sway | gamescope, libc6 (>= 2.34)
+Filename: https://github.com/irori-app/irori/releases/download/v1.6.7/irori-session_1.6.7-1_arm64.deb
+Size: 165108
+MD5sum: 8236b7d4c9dacee3e6ecabe4e67ddcb7
+SHA1: 076105499439bd59727b148baeb0fbe38331754a
+SHA256: 0de35ddbf5a2f64d19cab06ee37c614e63ba28d08455879d364787e4167ae645
+SHA512: 11e892778ea657739c0d9857da90acaa84e9d0748cf3fd046e5c32ca478e9987f32564e8e422972994d4df704f2fa64d427a81f967ebef38dc1edec31ea35b00
+Description: Standalone Linux Wayland gaming session launcher for Irori Big Picture
+ Standalone Wayland gaming session for Irori Big Picture, selectable from your
+ Linux display manager (SDDM, GDM, LightDM, greetd) without launching a full
+ desktop environment.
+
