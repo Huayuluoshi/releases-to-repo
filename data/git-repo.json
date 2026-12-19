@@ -129,6 +129,13 @@
             "arm64": "drawio-arm64-{version}.deb"
         }
     },
+    "DSH NEXT": {
+        "repo": "anywhere-labs/dsh-desktop",
+        "file_list": {
+            "amd64": "DSH-NEXT-{version}-next-amd64.deb",
+            "arm64": "DSH-NEXT-{version}-next-arm64.deb"
+        }
+    },
     "du-dust": {
         "repo": "bootandy/dust",
         "file_list": {

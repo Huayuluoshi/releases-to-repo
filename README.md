@@ -42,6 +42,7 @@ sudo apt update
 | dbeaver-ce | [DBeaver](https://github.com/dbeaver/dbeaver) | ✅ | ✅ |
 | dbx | [DBX](https://github.com/t8y2/dbx) | ✅ | ✅ |
 | draw.io | [draw.io](https://github.com/jgraph/drawio-desktop) | ✅ | ✅ |
+| dsh-desktop-next | [DSH NEXT](https://github.com/anywhere-labs/dsh-desktop) | ✅ | ✅ |
 | du-dust | [Dust](https://github.com/bootandy/dust) | ✅ | |
 | dufs | [Dufs](https://github.com/wcbing-deb-packager/dufs-debs)* | ✅ | ✅ |
 | easypostman | [EasyPostman](https://github.com/lakernote/easy-postman) | ✅ | ✅ |
