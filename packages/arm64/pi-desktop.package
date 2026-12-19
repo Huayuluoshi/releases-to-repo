@@ -1,18 +1,18 @@
 Package: pi-desktop
 Architecture: arm64
-Version: 0.24.0
+Version: 0.25.0
 Priority: optional
 Section: default
 Maintainer: vastsa <hhxk666@gmail.com>
-Installed-Size: 418748
+Installed-Size: 421225
 Depends: libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0
 Recommends: libappindicator3-1
-Filename: https://github.com/vastsa/PI-Desktop/releases/download/v0.24.0/pi-desktop_0.24.0_arm64.deb
-Size: 115591600
-MD5sum: 90d3f6c66efe47131b7d4415a46e28b3
-SHA1: 560dccfaa114f8d92bc2e01d3d7eb552999605be
-SHA256: c2ddbd0e4c36ca5663397e7a8cb20f6f3ea1b8502de7c4a4df3cd91c4dfc264b
-SHA512: 8b4fead2fe5b9984ee18530ea4e0561f78d0c2ed4e46b406c0a0962958b5d0cee72b6a267ec34bb3e5a524f46b5df80dc94969b66d8ec6b900dc55ee7e2862d5
+Filename: https://github.com/vastsa/PI-Desktop/releases/download/v0.25.0/pi-desktop_0.25.0_arm64.deb
+Size: 115901792
+MD5sum: 057e59f28d18d37d57f87bd1f3d2bfac
+SHA1: a0461db2d38e3c77fbfd4b0f3d2035d69659db6e
+SHA256: 068f2d3b83c3c266c25db1e843e0e14a42d09afbe14c252c0212ec92565ee120
+SHA512: 0b582af7573633ac74554acf6e31793a4d14c8427345702c884338a14f5b9f2bd4e47774b437c36f699998765b8718657848229c64c766e81d9d4d3d24514c90
 Homepage: https://github.com/vastsa/PI-Desktop
 Description: 
   PI-Desktop Electron application

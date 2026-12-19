@@ -1,17 +1,17 @@
 Package: fastfetch
 Architecture: arm64
-Version: 2.73.0
+Version: 2.73.1
 Priority: optional
 Section: utils
 Maintainer: Carter Li <zhangsongcui@live.cn>
-Installed-Size: 4414
+Installed-Size: 4426
 Depends: libc6 (>= 2.35)
-Filename: https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.0/fastfetch-linux-aarch64.deb
-Size: 1568298
-MD5sum: a3b2b161ea796a2053610a87148c7199
-SHA1: e1327ddee6ce126cdf198d43bbbac5dd4de10fbb
-SHA256: 8350e57727b0b3c8543bc4ddb90e9f76bf0ce6c96a83b0a6a636e36ee41bf1a2
-SHA512: 4da286f96416ee6443ff5dacf320da8dbca637a3b4c73f21f1a2634b6a01b070ed470a799036cc5cbf614d54b1c6377c4b87b5cba32c043e4b4a96184959b309
+Filename: https://github.com/fastfetch-cli/fastfetch/releases/download/2.73.1/fastfetch-linux-aarch64.deb
+Size: 1569672
+MD5sum: 63a80308f5e4b840e6c2eb4d7ac14e7a
+SHA1: e2de064a311328d3032e0fa21fd902d69032fc96
+SHA256: 9067204d178549d4109dc264b629f496c46af84ceb913648048d5c7d5cdfce78
+SHA512: 9483a87117b07e73618f3e960d9c48a033a1a25b83277bffe879dc9ed8296d5ff8863d174ac25f5e4affe3937787c2a14e79d9d79cc5b287a72fa025ed10d31a
 Homepage: https://github.com/fastfetch-cli/fastfetch
 Description: Fast neofetch-like system information tool
  fastfetch is a neofetch-like tool for fetching system information and displaying them in a pretty way. It is written mostly in C to achieve much better performance.
