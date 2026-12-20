@@ -1,18 +1,18 @@
 Package: xmcl
 Architecture: arm64
-Version: 0.77.2-1638
+Version: 0.77.3-1650
 Priority: optional
 Section: default
 Maintainer: ci010 <cijhn@hotmail.com>
-Installed-Size: 301270
+Installed-Size: 301638
 Depends: libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0
 Recommends: libappindicator3-1
-Filename: https://github.com/Voxelum/x-minecraft-launcher/releases/download/v0.77.2/xmcl-0.77.2-arm64.deb
-Size: 96811564
-MD5sum: 3d0ecbc1913376771f747b237c1c2efe
-SHA1: fea61491baac8a3f122d73e7a0bdeaf9833b0746
-SHA256: 967e9ddc0e0b5a79ab59c1cb155e7d2c6a8a41a095568f366f052c0405dc433c
-SHA512: ca386090ce9152e84216c0ef24c154e8675b0c5f84a0bbf491e3d6f11a8974ccfbc5d2df9d20a9dabbc72a19dc40da3fc8d9279ffce22ad81f1da6e9b1a2d995
+Filename: https://github.com/Voxelum/x-minecraft-launcher/releases/download/v0.77.3/xmcl-0.77.3-arm64.deb
+Size: 96719964
+MD5sum: 051179ea17b0d0101144f17a899576d5
+SHA1: b71bd21fedf8b16e5bfd9edf45544c4b814bd7fb
+SHA256: 059e017b949d2a3ccd77f674f2a61e87e089011f72529e115527649ed6cde2e3
+SHA512: 6f93bd5387ac4956fb009457c144bbd3835650954e91fa745375bf48987f2870a58dec2b5220b76324f6c367cbe6b166c0d8a7a2f844268e42869accba8ce5b1
 Homepage: https://github.com/voxelum/x-minecraft-launcher#readme
 Description: 
   XMCL - An open-source launcher for Minecraft
