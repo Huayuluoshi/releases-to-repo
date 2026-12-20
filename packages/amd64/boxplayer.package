@@ -1,16 +1,16 @@
 Package: box-player-6
 Architecture: amd64
-Version: 6.0.6
+Version: 6.0.7
 Priority: optional
 Maintainer: xbyboxplayer
-Installed-Size: 267150
+Installed-Size: 269204
 Depends: libegl1, libpulse0, libayatana-appindicator3-1, libwebkit2gtk-4.1-0, libgtk-3-0
-Filename: https://github.com/gaozhangmin/boxplayer/releases/download/v6.0.6/boxplayer-6.0.6-linux-amd64.deb
-Size: 134451902
-MD5sum: dd11612e634c6cf61652f9b936fc7784
-SHA1: 95c3acd23750af8ce71de510d133d7383c402e68
-SHA256: 1931a162a4597a455dddd44bd484a3c82d2631e054d2b5d498bbc7d3e25ca854
-SHA512: 49e184588942f693f93a053c9e2b7fd94ecf5afb4c067bd2ed4dfd3cf11564d6493e2306a51de8c4db3755d99015f8f573a6076b52c0e8ac56e1503bd82f15d4
+Filename: https://github.com/gaozhangmin/boxplayer/releases/download/v6.0.7/boxplayer-6.0.7-linux-amd64.deb
+Size: 136248478
+MD5sum: 82fec8cf280e82a1128dfc4c5d6b7d2a
+SHA1: be94dbcc8eb1575deac13311a90019279092cec5
+SHA256: fed9e74b8ad7b3908debaa5b217cf2ac45d9bac6e512ee03ce931466ea0bf94a
+SHA512: 291406df2fafc634a73d6e59c035540da8430d18fab4ae84cf499635e9eb294475eee635e9365536dc313919c5fd7268b6cb877f38811e90c23479a0655f2f5d
 Description: (none)
  (none)
 
