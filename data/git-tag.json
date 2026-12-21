@@ -12,8 +12,8 @@
     "code-server": "v4.151.0",
     "codium": "1.143.17232",
     "cryptomator": "1.19.7",
-    "dbeaver-ce": "26.3.0",
-    "draw.io": "v32.8.8",
+    "dbeaver-ce": "26.3.1",
+    "draw.io": "v33.0.6",
     "du-dust": "v1.2.8",
     "fastfetch": "2.73.1",
     "flameshot": "v13.3.0",
@@ -25,7 +25,7 @@
     "hiddify": "v5.9.15",
     "hoppscotch": "v26.11.1-0",
     "hugo": "v0.172.4",
-    "joplin": "v3.7.24",
+    "joplin": "v3.7.27",
     "koodo-reader": "v2.4.9",
     "localsend": "v1.19.1",
     "mihomo": "v1.19.35",
@@ -99,9 +99,9 @@
     "yetease-music": "v0.2.14",
     "motrix": "v2.7.1",
     "pi-desktop": "v0.25.0",
-    "irori-sign-in": "v1.6.7",
-    "irori": "v1.6.7",
+    "irori-sign-in": "v1.6.8",
+    "irori": "v1.6.8",
     "nerdctl": "v2.4.3",
     "buildkit": "v0.35.2",
-    "irori-session": "v1.6.7"
+    "irori-session": "v1.6.8"
 }

@@ -1,18 +1,18 @@
 Package: joplin
 Architecture: amd64
-Version: 3.7.24
+Version: 3.7.27
 Priority: optional
 Section: default
 Maintainer: Joplin Team <no-reply@joplinapp.org>
-Installed-Size: 636714
+Installed-Size: 636717
 Depends: libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0
 Recommends: libappindicator3-1
-Filename: https://github.com/laurent22/joplin/releases/download/v3.7.24/Joplin-3.7.24.deb
-Size: 168720160
-MD5sum: 3cebdb68097729000a0cd1e6cb7c284a
-SHA1: 4036cd06651f139b7c2dd003ce2629a418650814
-SHA256: af9cfd13bff5fbec8f9d50482a0b03e461f8ac20f9a9ee846fe10a722bc35705
-SHA512: abd10fb6a42959363933a85aac21628eccf938fbdf90f8d9b1886dd60001d7ca91f2174179d7398a18e6f8a9cdc27aec69173f210e26e7d60549d171fa6d1ce3
+Filename: https://github.com/laurent22/joplin/releases/download/v3.7.27/Joplin-3.7.27.deb
+Size: 167774980
+MD5sum: adcdcd82376bcdd534bcc2c2791db3a3
+SHA1: b9ccfdda706554f4acc481d5f459088d36e03fea
+SHA256: 10738ea27c45ab2fb5d5ddb9ce7bfbc548f95b735dfa85476f6c3a4bd6419a8b
+SHA512: d22ff6d7f0a085071cb884537795ded18822efbbbdbcaa6131a85f621d90ae5207f8d3e201f29d9c68b4992f8165ea5ded2a043519b5a7b630f61c7d9ec17666
 Homepage: https://github.com/laurent22/joplin#readme
 Description: 
   Joplin for Desktop
