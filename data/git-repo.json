@@ -524,7 +524,7 @@
     "shrimpsend": {
         "repo": "https://github.com/shrimpsend/releases",
         "file_list": {
-            "amd64": "Shrimpsend-linux-cn-x64-{version}.deb",
+            "amd64": "Shrimpsend-linux-cn-x64-{version}.deb"
         }
     },
     "simplenote": {
