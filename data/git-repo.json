@@ -526,7 +526,7 @@
         "file_list": {
             "amd64": "Shrimpsend-linux-cn-x64-{version}.deb",
         }
-    }
+    },
     "simplenote": {
         "repo": "Automattic/simplenote-electron",
         "file_list": {
