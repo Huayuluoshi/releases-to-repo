@@ -97,6 +97,7 @@ sudo apt update
 | reqable | [Reqable](https://github.com/reqable/reqable-app) | ✅ | |
 | reaper-installer | [REAPER](https://github.com/Huayuluoshi/reaper-installer) | ✅ | ✅ |
 | rustdesk | [RustDesk](https://github.com/rustdesk/rustdesk) | ✅ | ✅ |
+| shrimpsend | [虾传](https://github.com/shrimpsend/releases) | ✅ |  |
 | simplenote | [Simplenote](https://github.com/Automattic/simplenote-electron) | ✅ | ✅ |
 | siyuan | [思源笔记](https://github.com/siyuan-note/siyuan) | ✅ | ✅ |
 | sparkle | [Sparkle](https://github.com/xishang0128/sparkle) | ✅ | ✅ |

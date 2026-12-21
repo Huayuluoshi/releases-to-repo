@@ -521,6 +521,12 @@
             "arm64": "rustdesk-{releases_tag}-aarch64.deb"
         }
     },
+    "shrimpsend": {
+        "repo": "https://github.com/shrimpsend/releases",
+        "file_list": {
+            "amd64": "Shrimpsend-linux-cn-x64-{version}.deb"
+        }
+    }
     "simplenote": {
         "repo": "Automattic/simplenote-electron",
         "file_list": {
